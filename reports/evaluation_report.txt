@@ -1,0 +1,43 @@
+========================================================================
+TACTICAL RADAR AI MODEL - SYNTHETIC EVALUATION REPORT
+========================================================================
+IMPORTANT DISCLAIMER:
+These metrics measure performance exclusively on a synthetic dataset
+generated from simulation rules. They do NOT establish real-world
+sensor accuracy or physical field performance.
+
+Model Type        : DecisionTreeClassifier (criterion=gini)
+Max Depth Config  : 6 (actual depth=6, leaves=22)
+Random Seed       : 42
+Total Dataset     : 12000 records
+Test Split Size   : 1800 records (15% stratified hold-out)
+Val Accuracy      : 0.9983
+
+OVERALL TEST METRICS (SYNTHETIC DATA)
+------------------------------------------------------------------------
+Accuracy          : 0.9978
+Precision (Macro) : 0.9979   | Precision (Weighted): 0.9978
+Recall    (Macro) : 0.9977   | Recall    (Weighted): 0.9978
+F1-Score  (Macro) : 0.9978   | F1-Score  (Weighted): 0.9978
+
+PER-CLASS CLASSIFICATION REPORT
+------------------------------------------------------------------------
+precision    recall  f1-score   support
+
+            NORMAL     0.9980    0.9959    0.9969       489
+      MOTION_EVENT     0.9936    1.0000    0.9968       466
+     OBJECT_NEARBY     1.0000    0.9950    0.9975       404
+MULTI_SENSOR_EVENT     1.0000    1.0000    1.0000       441
+
+          accuracy                         0.9978      1800
+         macro avg     0.9979    0.9977    0.9978      1800
+      weighted avg     0.9978    0.9978    0.9978      1800
+
+CONFUSION MATRIX (rows=true, cols=predicted)
+------------------------------------------------------------------------
+Classes: NORMAL, MOTION_EVENT, OBJECT_NEARBY, MULTI_SENSOR_EVENT
+[[487,   2,   0,   0],
+ [  0, 466,   0,   0],
+ [  1,   1, 402,   0],
+ [  0,   0,   0, 441]]
+========================================================================

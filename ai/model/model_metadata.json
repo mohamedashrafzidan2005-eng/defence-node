@@ -1,0 +1,23 @@
+{
+  "header_path": "esp32/model/ai_model.h",
+  "num_features": 9,
+  "feature_names": [
+    "pir",
+    "ir",
+    "pir_ready",
+    "distance_cm",
+    "prev_distance_cm",
+    "distance_change_cm",
+    "ultrasonic_valid",
+    "distance_detected",
+    "motion_indicator"
+  ],
+  "class_names": [
+    "NORMAL",
+    "MOTION_EVENT",
+    "OBJECT_NEARBY",
+    "MULTI_SENSOR_EVENT"
+  ],
+  "tree_depth": 6,
+  "num_leaves": 22
+}

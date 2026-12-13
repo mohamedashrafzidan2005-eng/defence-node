@@ -1,0 +1,36 @@
+{
+  "model_type": "DecisionTreeClassifier",
+  "criterion": "gini",
+  "max_depth": 6,
+  "min_samples_leaf": 10,
+  "actual_tree_depth": 6,
+  "num_leaves": 22,
+  "random_seed": 42,
+  "dataset_path": "data/sensor_data.csv",
+  "total_records": 12000,
+  "split_sizes": {
+    "train": 8400,
+    "validation": 1800,
+    "test": 1800
+  },
+  "feature_names": [
+    "pir",
+    "ir",
+    "pir_ready",
+    "distance_cm",
+    "prev_distance_cm",
+    "distance_change_cm",
+    "ultrasonic_valid",
+    "distance_detected",
+    "motion_indicator"
+  ],
+  "class_names": [
+    "NORMAL",
+    "MOTION_EVENT",
+    "OBJECT_NEARBY",
+    "MULTI_SENSOR_EVENT"
+  ],
+  "train_accuracy_synthetic": 0.997738,
+  "validation_accuracy_synthetic": 0.998333,
+  "disclaimer": "Model trained and validated exclusively on synthetic rule-generated sensor data. Synthetic metrics do not establish real-world physical accuracy."
+}
